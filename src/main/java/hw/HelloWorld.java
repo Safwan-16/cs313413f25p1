@@ -1,12 +1,16 @@
 package hw;
 
+import java.time.LocalDate;
+
 public class HelloWorld {
 
   public String getMessage() {
-    return "hello world";
+
+      return "hello world";
   }
 
   public int getYear() {
-    return 2024;
+
+      return LocalDate.now().getYear();
   }
 }

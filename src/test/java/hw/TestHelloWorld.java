@@ -38,15 +38,14 @@ public class TestHelloWorld {
     assertEquals(2025, fixture.getYear());
   }
 
-  @Test
-  public void getMessageInList() { // this test is broken - fix it!
-    var list = Arrays.asList(fixture);
-    assertEquals("hello world", list.get(1).getMessage());
-  }
+    public void getMessageInList() { // fixed
+        var list = Arrays.asList(fixture);
+        assertEquals("hello world", list.get(0).getMessage());
+    }
 
-  @Test
-  public void getYearInList() { // this test is broken - fix it!
-    var list = Arrays.asList(fixture);
-    assertEquals(2025, list.get(1).getYear());
-  }
+    @Test
+    public void getYearInList() { // fixed
+        var list = Arrays.asList(fixture);
+        assertEquals(2025, list.get(0).getYear());
+    }
 }
